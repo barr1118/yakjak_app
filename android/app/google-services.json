@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "891745849874",
+    "project_id": "yakjak-fc2ca",
+    "storage_bucket": "yakjak-fc2ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891745849874:android:09903a516e794588663ecb",
+        "android_client_info": {
+          "package_name": "com.example.yakjak_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "891745849874-80bu681f62gs4mjkrfcg2p0e42im0b31.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC44BpaY4EmIblSiFPI0SxAZ_7SRLaLOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "891745849874-80bu681f62gs4mjkrfcg2p0e42im0b31.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
